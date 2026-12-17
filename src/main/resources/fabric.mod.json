@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "liquidglass",
+  "version": "${version}",
+  "name": "Liquid Glass",
+  "description": "Client-only visual enhancement: iOS-style Liquid Glass HUD pills and settings menu with spring animations. Purely cosmetic, no gameplay advantages.",
+  "authors": ["Sonnet"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.sonnet.liquidglass.client.LiquidGlassClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
